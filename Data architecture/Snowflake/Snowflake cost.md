@@ -4,7 +4,6 @@
 - <span style="color:rgb(216, 203, 251)">Price of a Snowflake Credit changes depending on the edition we use</span>. The higher the version the greater the cost per credit.
 # Storage cost
 ## On-demand storage
-## Capacity storage
 - Account is charged for the storage is used.
 - Cost per TB is $40 per month.
 ## Capacity storage

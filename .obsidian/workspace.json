@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3b3e2926cccb3aeb",
+            "id": "1146c7d0d5899288",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,7 +22,21 @@
             }
           },
           {
-            "id": "03aa0bd8665c7e6f",
+            "id": "e529b8a30e69cc7d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Snowflake/Snowflake objects.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Snowflake objects"
+            }
+          },
+          {
+            "id": "a7d12b92e8d6b390",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -36,77 +50,21 @@
             }
           },
           {
-            "id": "0df56bed7104055f",
+            "id": "9c3695d9be139ef7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data architecture/Snowflake/Snowflake index.md",
+                "file": "Data architecture/Snowflake/Snowflake table types.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Snowflake index"
-            }
-          },
-          {
-            "id": "ac3864bc2a047edc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data architecture/Snowflake/Snowflake index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Snowflake index"
-            }
-          },
-          {
-            "id": "ae9b59e34e0dcffc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data architecture/Snowflake/Snowflake index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Snowflake index"
-            }
-          },
-          {
-            "id": "3e31f14ce58d0281",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data architecture/Snowflake/Snowflake index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Snowflake index"
-            }
-          },
-          {
-            "id": "da5cd364edf31fef",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data architecture/Snowflake/Snowflake cost.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Snowflake cost"
+              "title": "Snowflake table types"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -227,7 +185,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Data architecture/Snowflake/Snowflake cost.md",
+                "file": "Data architecture/Snowflake/Snowflake table types.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -254,45 +212,45 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "da5cd364edf31fef",
+  "active": "9c3695d9be139ef7",
   "lastOpenFiles": [
-    "Data architecture/Snowflake/Snowflake cost.md",
     "Data architecture/Snowflake/Snowflake index.md",
-    "Data architecture/Snowflake/Snowflake editions.md",
-    "Data architecture/Snowflake/Snowflake introduction.md",
-    "Data processing/Apache Spark/Pyspark/Pyspark index.md",
+    "Data architecture/Snowflake/Snowflake view types.md",
     "Data architecture/Snowflake/Snowflake objects.md",
-    "Data architecture/Snowflake/Snowflake streams.md",
-    "Images/Pasted image 20261122092942.png",
-    "Data architecture/Snowflake/Snowflake snowpipes.md",
-    "Data architecture/Snowflake/Snowflake tasks.md",
+    "Data architecture/Snowflake/Snowflake table types.md",
+    "Data architecture/Snowflake/Snowflake storage.md",
+    "Data architecture/Snowflake/Snowflake introduction.md",
+    "Data architecture/Snowflake/Snowflake editions.md",
     "Data architecture/Snowflake/Snowflake architecture.md",
-    "Data architecture/Snowflake/Apache iceberg.md",
-    "Images/Pasted image 20261121151624.png",
-    "Images/Pasted image 20261121151606.png",
-    "Data architecture/Snowflake/Snowflake virtual warehouse.md",
-    "Data architecture/Snowflake/Snwoflake storage.md",
-    "Images/Pasted image 20261121145612.png",
-    "Images/Pasted image 20261121141804.png",
-    "Images/Pasted image 20261121104038.png",
+    "Data architecture/Snowflake/Snowflake COPY command.md",
+    "Data architecture/Snowflake/Snowflake load data types.md",
+    "Data architecture/Snowflake/Snowflake stages.md",
     "Data architecture/Databricks/Databricks index.md",
-    "Data architecture/Databricks/Databricks compute/Databricks best practices for serverless compute.md",
-    "Data architecture/Data architecture index.md",
-    "Data architecture/Data warehouse/Data warehouse index.md",
-    "Images/Pasted image 20261121095349.png",
-    "Data architecture/Databricks/Databricks AI/Databricks agents.md",
+    "Data processing/Data ingestion/SFTP protocol.md",
+    "Data processing/Streaming data index.md",
+    "Data architecture/Databricks/Databricks CI-CD/Declarative automation bundles.md",
     "Data architecture/Databricks/Databricks compute/Databricks serverless compute.md",
     "Data architecture/Databricks/Databricks AI/Genie code.md",
-    "Data architecture/Databricks/Databricks compute/Pasted image 20261018150832.png",
-    "Images/Pasted image 20261018150856.png",
-    "Data architecture/Databricks/Databricks compute/Databricks query profile.md",
-    "Images/Pasted image 20261018150935.png",
+    "Data architecture/Databricks/Databricks AI/Databricks agents.md",
+    "Data architecture/Databricks/Databricks SQL Warehouse/Databricks SQL Warehouse snippets.md",
+    "Data architecture/Databricks/Databricks SQL Warehouse/Databricks SQL Warehouse parameters.md",
+    "Data architecture/Databricks/Databricks SQL Warehouse/Databricks SQL Warehouse introduction.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance PII, PHI, Encryption and privacy.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance constraints.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance delta sharing.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance permissions.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance identities.md",
+    "Images/Pasted image 20261129135552.png",
+    "Images/Pasted image 20261129093643.png",
+    "Images/Pasted image 20261129092229.png",
+    "Images/Pasted image 20261129091015.png",
+    "Images/Pasted image 20261129083308.png",
+    "Images/Pasted image 20261128133822.png",
+    "Images/Pasted image 20261127192724.png",
+    "Images/Pasted image 20261127185816.png",
+    "Images/Pasted image 20261127134646.png",
+    "Images/Pasted image 20261127134536.png",
     "Data architecture/Databricks/Databricks compute",
-    "Data processing/Apache Spark/Pyspark/Pyspark data skewness.md",
-    "Data processing/Apache Spark/Pyspark/Pyspark parallelism.md",
-    "Data processing/Apache Spark/Pyspark/Pyspark logical and physical plans.md",
-    "Excalidraw/Drawing 2026-01-17 13.15.09.excalidraw.md",
-    "Data processing/Apache Spark/Pyspark/Pyspark Spark SQL.md",
     "Data architecture/Databricks/Databricks AI",
     "Data architecture/Databricks/Databricks CI-CD",
     "Data concepts",
