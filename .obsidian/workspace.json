@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data architecture/Snowflake/Snowflake index.md",
+                "file": "Data architecture/Snowflake/Snowflake COPY command.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Snowflake index"
+              "title": "Snowflake COPY command"
             }
           },
           {
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -185,7 +185,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Data architecture/Snowflake/Snowflake table types.md",
+                "file": "Data architecture/Snowflake/Snowflake COPY command.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,12 +212,12 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "9c3695d9be139ef7",
+  "active": "a7d12b92e8d6b390",
   "lastOpenFiles": [
     "Data architecture/Snowflake/Snowflake index.md",
+    "Data architecture/Snowflake/Snowflake table types.md",
     "Data architecture/Snowflake/Snowflake view types.md",
     "Data architecture/Snowflake/Snowflake objects.md",
-    "Data architecture/Snowflake/Snowflake table types.md",
     "Data architecture/Snowflake/Snowflake storage.md",
     "Data architecture/Snowflake/Snowflake introduction.md",
     "Data architecture/Snowflake/Snowflake editions.md",

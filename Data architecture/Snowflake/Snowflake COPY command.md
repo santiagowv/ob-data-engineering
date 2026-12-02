@@ -4,8 +4,8 @@ It's used to <span style="color:rgb(216, 203, 251)">load data from Snowflake sta
 ![[Pasted image 20261121141804.png|524]]
 
 ```sql
-COPY INTO EMPLOYEES
-FROM @HRMS.HR.AWS_LOAD_CSV_STAGE
+COPY INTO HRMS.ETL.EMPLOYEES_COPY FROM @AWS_ETL_CSV_STAGE;
+FORCE=TRUE; -- Force file reload even if it creates duplicates 
 ON_ERROR=CONTINUE;
 ```
 ## Copy options
