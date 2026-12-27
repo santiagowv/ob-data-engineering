@@ -64,7 +64,11 @@ Index:
 	- [[Databricks SQL warehouse snippets]]
 	- [[Databricks SQL warehouse caching]]
 - Databricks CI/CD:
+	- [[Databricks deployment tools]]
 	- [[Declarative automation bundles]]
+	- [[Declarative automation bundles templates]]
+	- [[Databricks CICD workflow]]
+	- [[Develop with vs code]]
 - Databricks AI:
 	- [[Genie code]]
 	- [[Databricks agents]]

@@ -75,5 +75,80 @@ SELECT col1, col2 FROM my_table;
 - **String:** VARCHAR.
 - **Logical:** BOOLEAN.
 - **Date and time:** DATE.
-- **Semi-structured:** ARRAY.
 - **Geospatial:** GEOGRAPHY.
+## Semi-structured data
+### Object
+<span style="color:rgb(216, 203, 251)">Consists of one or more key value pairs</span> where each key is a unique string and value can be provided for this unique string or key.
+```sql
+CREATE TABLE EMPLOYEE_DATA (
+    EMPLOYEE_INFO OBJECT
+);
+
+SELECT
+    e.EMPLOYEE_INFO:name,
+    e.EMPLOYEE_INFO:age,
+    e.EMPLOYEE_INFO:skill
+FROM EMPLOYEE_DATA e;
+```
+Nested objects:
+```sql
+SELECT
+	e.EMPLOYEE_INFO:name,
+	e.EMPLOYEE_INFO:age,
+	e.EMPLOYEE_INFO:skill,
+	e.EMPLOYEE_INFO:address.street
+FROM EMPLOYEE_DATA e;
+```
+### Array
+<span style="color:rgb(216, 203, 251)">Ordered collection of elements and it stores a list of values</span>. The elements in the array have a specific sequence and we can access each element by its position (index).
+```sql
+CREATE TABLE EMPLOYEE_DATA
+(
+	EMPLOYEE_INFO ARRAY
+)
+
+SELECT
+	EMPLOYEE_INFO.skills[0],
+	EMPLOYEE_INFO.skills[1],
+	EMPLOYEE_INFO.skills[2]
+FROM EMPLOYEE_DATA;
+```
+### Variant
+It <span style="color:rgb(216, 203, 251)">can store both OBJECT and ARRAY data</span> either individually or combined together.
+```sql
+CREATE TABLE EMPLOYEE_DATA
+(
+	EMPLOYEE_INFO VARIANT
+)
+
+SELECT
+	EMPLOYEE_INFO:skills[0].skill_name::STRING
+FROM EMPLOYEE_DATA;
+;
+```
+### LATERAL FLATTEN
+<span style="color:rgb(216, 203, 251)">Transforms semi-structured data</span> (`VARIANT`, `OBJECT`, or `ARRAY`) <span style="color:rgb(216, 203, 251)">into individual rows</span> while maintaining their relationship with the original record.
+```sql
+SELECT
+    EMPLOYEE_INFO:employee_id::STRING AS EMPLOYEE_ID,
+    EMPLOYEE_INFO:employee_name::STRING AS EMPLOYEE_NAME,
+    EMPLOYEE_INFO:position::STRING AS JOB_RANK,
+    fs.VALUE:proficiency_level AS PROFICIENCY_LEVEL,
+    fs.VALUE:skill_name AS SKILL_NAME
+FROM EMPLOYEE_DATA_JSON_FLATTEN,
+LATERAL FLATTEN(EMPLOYEE_INFO:skills) fs;
+```
+
+Use multiple `LATERAL FLATTEN` functions to expand multiple arrays, <span style="color:rgb(216, 203, 251)">generating a row for each combination of their elements within the original record</span>.
+```sql
+SELECT
+    EMPLOYEE_INFO:employee_id::STRING AS EMPLOYEE_ID,
+    EMPLOYEE_INFO:employee_name::STRING AS EMPLOYEE_NAME,
+    EMPLOYEE_INFO:position::STRING AS JOB_RANK,
+    fs.VALUE:proficiency_level AS PROFICIENCY_LEVEL,
+    fs.VALUE:skill_name AS SKILL_NAME,
+    fp.VALUE
+FROM EMPLOYEE_DATA_JSON_FLATTEN,
+LATERAL FLATTEN(EMPLOYEE_INFO:skills) fs,
+LATERAL FLATTEN(EMPLOYEE_INFO:phone_numbers) fp;
+```

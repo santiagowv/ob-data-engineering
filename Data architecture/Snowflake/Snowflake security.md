@@ -10,7 +10,7 @@ Roles are <span style="color:rgb(216, 203, 251)">objects to which priviliges on 
 # Priviliges
 If we assume a role and create an object with that role the assugmed role will be the owner of the object.
 ## Ownership
-The OWNERSHIP privilige is the higherst level of priviliges available for a given object and <span style="color:rgb(216, 203, 251)">gives the owner full control over the object</span>.
+The OWNERSHIP privilige is the highest level of priviliges available for a given object and <span style="color:rgb(216, 203, 251)">gives the owner full control over the object</span>.
 ## Create
 The CREATE privilege <span style="color:rgb(216, 203, 251)">grants the ability to create objects</span> in Snowflake.
 ## Modify

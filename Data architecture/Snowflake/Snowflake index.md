@@ -12,11 +12,11 @@ Index:
 	- [[Snowflake view types]]
 	- [[Apache iceberg]]
 	- [[Snowflake zero copy cloning]]
-
+- Snowflake processing:
+	-  [[Snowflake snowpipes]]
+	- [[Snowflake tasks]]
 - [[Snowflake architecture]]
 - [[Snowflake virtual warehouse]]
-- [[Snowflake snowpipes]]
-- [[Snowflake tasks]]
 - [[Snowflake streams]]
 - [[Snowflake cost]]
 - [[Snowflake SnowSQL]]
