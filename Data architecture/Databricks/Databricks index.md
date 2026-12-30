@@ -70,8 +70,12 @@ Index:
 	- [[Databricks CICD workflow]]
 	- [[Develop with vs code]]
 - Databricks AI:
-	- [[Genie code]]
-	- [[Databricks agents]]
+	- [[Genie Code]]
+	- [[Genie Agents]]
+	- [[Genie One]]
+	- [[Genie Ontology]]
+	- [[Genie App builder]]
+	- [[Genie ZeroOps]]
 - Databricks compute:
 	- [[Databricks serverless compute]]
 	- [[Databricks best practices for serverless compute]]

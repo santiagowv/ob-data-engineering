@@ -15,9 +15,9 @@ Index:
 - Snowflake processing:
 	-  [[Snowflake snowpipes]]
 	- [[Snowflake tasks]]
+	- [[Snowflake streams]]
 - [[Snowflake architecture]]
 - [[Snowflake virtual warehouse]]
-- [[Snowflake streams]]
 - [[Snowflake cost]]
 - [[Snowflake SnowSQL]]
 - [[Snowflake security]]

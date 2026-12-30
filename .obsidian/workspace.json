@@ -44,7 +44,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data architecture/Snowflake/Snowflake tasks.md",
+                "file": "Data architecture/Snowflake/Snowflake index.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -52,11 +52,113 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Snowflake tasks"
+              "title": "Snowflake index"
+            }
+          },
+          {
+            "id": "0b232d35c9eb42a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Databricks index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Databricks index"
+            }
+          },
+          {
+            "id": "33b97c50cea21dd9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Databricks index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Databricks index"
+            }
+          },
+          {
+            "id": "0a8d7d8c48a3cf8b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Databricks index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Databricks index"
+            }
+          },
+          {
+            "id": "903cbb53415850b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Databricks index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Databricks index"
+            }
+          },
+          {
+            "id": "dfa9d677b02618af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Databricks index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Databricks index"
+            }
+          },
+          {
+            "id": "034d78e747d2fd52",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Databricks AI/Genie ZeroOps.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Genie ZeroOps"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -115,7 +217,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 342.0625
+    "width": 354.140625
   },
   "right": {
     "id": "93941b41ffd53ce4",
@@ -177,7 +279,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Data architecture/Snowflake/Snowflake tasks.md",
+                "file": "Data architecture/Databricks/Databricks AI/Genie ZeroOps.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,14 +306,23 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "04d94e106667d279",
+  "active": "034d78e747d2fd52",
   "lastOpenFiles": [
-    "Data architecture/Snowflake/Snowflake index.md",
+    "Data architecture/Databricks/Databricks AI/Genie ZeroOps.md",
+    "Data architecture/Databricks/Databricks index.md",
+    "Data architecture/Databricks/Databricks AI/Genie Agents.md",
+    "Data architecture/Databricks/Databricks AI/Genie App builder.md",
+    "Data architecture/Databricks/Databricks AI/Genie Ontology.md",
+    "Data architecture/Databricks/Databricks AI/Genie One.md",
+    "Data architecture/Databricks/Databricks AI/Genie Code.md",
+    "Images/Pasted image 20261229191727.png",
+    "Data architecture/Snowflake/Snowflake tasks.md",
     "Data architecture/Snowflake/Snowflake snowpipes.md",
+    "Data architecture/Snowflake/Snowflake index.md",
+    "Data architecture/Snowflake/Snowflake streams.md",
     "Data architecture/Snowflake/Snowflake COPY command.md",
     "Data storage/Delta lake/Delta lake liquid clustering.md",
     "Data storage/Delta lake/Delta lake OPTIMIZE command.md",
-    "Data architecture/Snowflake/Snowflake streams.md",
     "Data architecture/Snowflake/Snowflake objects.md",
     "Data architecture/Snowflake/Snowflake table types.md",
     "Data architecture/Snowflake/Snowflake storage.md",
@@ -219,30 +330,21 @@
     "Data architecture/Snowflake/Snowflake stages.md",
     "Data quality/Quality considerations.md",
     "Data storage/Delta lake/Delta lake index.md",
-    "Data architecture/Databricks/Databricks index.md",
     "Data processing/Apache Spark/Pyspark/Pyspark index.md",
     "Data processing/Apache Spark/Pyspark/Pyspark parallelism.md",
     "Data architecture/Snowflake/Snowflake virtual warehouse.md",
     "Data architecture/Snowflake/Snowflake editions.md",
     "Data architecture/Snowflake/Snowflake introduction.md",
-    "Data architecture/Databricks/Databricks CI-CD/Declarative automation bundles.md",
-    "Data architecture/Databricks/Databricks CI-CD/Databricks CICD workflow.md",
-    "Data architecture/Databricks/Databricks CI-CD/Databricks deployment tools.md",
-    "Data architecture/Databricks/Databricks CI-CD/Develop with vs code.md",
-    "Data architecture/Databricks/Databricks CI-CD/Declarative automation bundles templates.md",
     "Images/Pasted image 20261214191515.png",
     "Images/Pasted image 20261213145053.png",
     "Images/Pasted image 20261213143921.png",
     "Images/Pasted image 20261213143518.png",
-    "Data architecture/Databricks/Databricks magic commands and utilities.md",
-    "Databricks CI/CD workflow.md",
     "Databricks CI",
     "Images/Pasted image 20261213090907.png",
     "Images/Pasted image 20261213090412.png",
     "Images/Pasted image 20261213085440.png",
     "Images/Pasted image 20261213085025.png",
     "Images/Pasted image 20260118201238.png",
-    "Images/Pasted image 20261129135552.png",
     "Data architecture/Databricks/Databricks compute",
     "Data architecture/Databricks/Databricks AI",
     "Data architecture/Databricks/Databricks CI-CD",
